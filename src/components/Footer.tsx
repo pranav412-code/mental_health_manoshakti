@@ -1,4 +1,3 @@
-import React from 'react';
 import { Twitter, ChevronUp } from 'lucide-react';
 
 const Footer = () => {

@@ -1,7 +1,6 @@
-import React from 'react';
-import Navbar from './components/Navbar';
-import TestingFormSection from './components/TestingFormSection';
-import Footer from './components/Footer';
+import Navbar from './components/Navbar.tsx';
+import TestingFormSection from './components/TestingFormSection.tsx';
+import Footer from './components/Footer.tsx';
 
 function App() {
   return (
